@@ -1,0 +1,1 @@
+Виджет доставки CDEK • [Пример работы](https://widget.cdek.ru/) • [Заключить договор](https://www.cdek.ru/ru/B2C-B2B-FORM/) • [Рассчитать стоимость отправления](https://www.cdek.ru/ru/)
