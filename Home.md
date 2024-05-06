@@ -21,4 +21,4 @@
 Установка и настройка виджета описана в соответствующих разделах вики: [Установка](Установка-3.0) и [Настройка](Настройка-3.0).
 
 > [!NOTE]
-> В обсуждениях можно найти [FAQ](https://github.com/cdek-it/widget/discussions/categories/show-and-tell) и [идеи по доработке виджета](https://github.com/cdek-it/widget/discussions/categories/ideas)
+> В обсуждениях можно найти [FAQ](https://github.com/cdek-it/widget/wiki/FAQ) и [идеи по доработке виджета](https://github.com/cdek-it/widget/discussions/categories/ideas)
