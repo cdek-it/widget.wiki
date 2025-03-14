@@ -3,7 +3,8 @@
 
 # Пример внешнего вида
 ![image](https://github.com/cdek-it/widget/assets/25276845/524f6e74-8737-41c9-9799-3e66d7dfa8bd)
-![image](https://github.com/cdek-it/widget/assets/25276845/c1e73a5b-851f-4568-837d-25ad1eda0756)
+![image](https://github.com/user-attachments/assets/9c22618b-52d4-4446-807b-df722b292ab1)
+
 
 # Совместимость
 
