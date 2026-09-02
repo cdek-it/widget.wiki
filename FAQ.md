@@ -9,7 +9,7 @@
 
 <details>
 <summary>Как активировать тестовый режим в виджете 3.0?</summary>
-Тестовые ключи размещены в [документации](https://api-docs.cdek.ru/29923849.html)
+Тестовые ключи размещены в [документации](https://apidoc.cdek.ru/#tag/common/Podklyuchenie-k-servisu)
 
 Для работы с тестовыми ключами необходимо на 11 строке [service.php](https://github.com/cdek-it/widget/blob/main/dist/service.php#L11) дописать еще одним параметром адрес тестовой среды 'https://api.edu.cdek.ru/v2', поскольку по умолчанию service.php работает с [боевой средой](https://github.com/cdek-it/widget/blob/main/dist/service.php#L37)
 
